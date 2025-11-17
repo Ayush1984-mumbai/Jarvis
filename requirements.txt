@@ -1,0 +1,13 @@
+eel
+feedparser
+pygame
+pyttsx3
+SpeechRecognition
+wikipedia
+pywhatkit
+google-generativeai
+python-dotenv
+pyautogui
+pyperclip
+pvporcupine
+pyaudio

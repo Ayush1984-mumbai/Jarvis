@@ -1,0 +1,127 @@
+2025-11-17 15:38:32,784 [INFO] SPEAK: Initializing Jarvis version 2
+2025-11-17 15:38:32,852 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\sandi\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-17 15:38:32,853 [INFO] Using writeable comtypes cache directory: 'C:\Users\sandi\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2025-11-17 15:38:35,741 [INFO] SPEAK: Initialized Jarvis version 2 successfully.
+2025-11-17 15:38:39,032 [INFO] SPEAK: You can now ask me questions or give commands.
+2025-11-17 15:38:42,938 [INFO] 127.0.0.1 - - [2025-11-17 15:38:42] "GET /index.html HTTP/1.1" 200 1205 0.001156
+2025-11-17 15:38:42,965 [INFO] 127.0.0.1 - - [2025-11-17 15:38:42] "GET /style.css HTTP/1.1" 200 1973 0.014553
+2025-11-17 15:38:42,966 [INFO] 127.0.0.1 - - [2025-11-17 15:38:42] "GET /script.js HTTP/1.1" 200 2948 0.000423
+2025-11-17 15:38:42,966 [INFO] 127.0.0.1 - - [2025-11-17 15:38:42] "GET /eel.js HTTP/1.1" 200 6102 0.000253
+2025-11-17 15:38:43,017 [INFO] 127.0.0.1 - - [2025-11-17 15:38:43] "GET /favicon.ico HTTP/1.1" 404 882 0.002166
+2025-11-17 15:38:46,639 [INFO] HANDLE QUERY: Hi
+2025-11-17 15:38:46,640 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 15:39:27,015 [ERROR] Gemini configuration failed: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+Traceback (most recent call last):
+  File "e:\Jarvis v3\Jarvis.py", line 118, in <module>
+    GEMINI_MODEL = genai.GenerativeModel(model_name="gemini-1.5-flash", api_version="v1")  # \u2705 New API works here
+TypeError: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+2025-11-17 15:39:28,135 [INFO] SPEAK: Initializing Jarvis version 2
+2025-11-17 15:39:28,184 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\sandi\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-17 15:39:28,185 [INFO] Using writeable comtypes cache directory: 'C:\Users\sandi\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2025-11-17 15:39:30,905 [INFO] SPEAK: Initialized Jarvis version 2 successfully.
+2025-11-17 15:39:34,188 [INFO] SPEAK: You can now ask me questions or give commands.
+2025-11-17 15:39:37,973 [INFO] 127.0.0.1 - - [2025-11-17 15:39:37] "GET /index.html HTTP/1.1" 200 1205 0.001350
+2025-11-17 15:39:37,982 [INFO] 127.0.0.1 - - [2025-11-17 15:39:37] "GET /style.css HTTP/1.1" 200 1973 0.000666
+2025-11-17 15:39:37,983 [INFO] 127.0.0.1 - - [2025-11-17 15:39:37] "GET /eel.js HTTP/1.1" 200 6102 0.000223
+2025-11-17 15:39:37,984 [INFO] 127.0.0.1 - - [2025-11-17 15:39:37] "GET /script.js HTTP/1.1" 200 2948 0.000415
+2025-11-17 15:39:40,864 [INFO] HANDLE QUERY: Hi
+2025-11-17 15:39:40,864 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 15:40:14,946 [INFO] HANDLE QUERY: hi
+2025-11-17 15:40:14,946 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 15:40:22,627 [ERROR] Gemini configuration failed: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+Traceback (most recent call last):
+  File "e:\Jarvis v3\Jarvis.py", line 118, in <module>
+    GEMINI_MODEL = genai.GenerativeModel(model_name="gemini-1.5-flash", api_version="v1")  # \u2705 New API works here
+TypeError: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+2025-11-17 15:40:23,365 [INFO] SPEAK: Initializing Jarvis version 2
+2025-11-17 15:40:23,419 [INFO] Imported existing <module 'comtypes.gen' from 'C:\\Users\\sandi\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-17 15:40:23,419 [INFO] Using writeable comtypes cache directory: 'C:\Users\sandi\AppData\Local\Programs\Python\Python313\Lib\site-packages\comtypes\gen'
+2025-11-17 15:40:26,129 [INFO] SPEAK: Initialized Jarvis version 2 successfully.
+2025-11-17 15:40:29,413 [INFO] SPEAK: You can now ask me questions or give commands.
+2025-11-17 15:40:33,238 [INFO] 127.0.0.1 - - [2025-11-17 15:40:33] "GET /index.html HTTP/1.1" 200 1205 0.001120
+2025-11-17 15:40:33,250 [INFO] 127.0.0.1 - - [2025-11-17 15:40:33] "GET /style.css HTTP/1.1" 200 1973 0.000680
+2025-11-17 15:40:33,250 [INFO] 127.0.0.1 - - [2025-11-17 15:40:33] "GET /eel.js HTTP/1.1" 200 6102 0.000236
+2025-11-17 15:40:33,251 [INFO] 127.0.0.1 - - [2025-11-17 15:40:33] "GET /script.js HTTP/1.1" 200 2948 0.000433
+2025-11-17 15:40:36,528 [INFO] HANDLE QUERY: hi
+2025-11-17 15:40:36,528 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 16:01:27,594 [ERROR] Gemini configuration failed: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+Traceback (most recent call last):
+  File "e:\Jarvis v3\Jarvis.py", line 118, in <module>
+    GEMINI_MODEL = genai.GenerativeModel(model_name="gemini-1.5-flash", api_version="v1")  # \u2705 New API works here
+TypeError: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+2025-11-17 16:01:28,792 [INFO] SPEAK: Initializing Jarvis version 2
+2025-11-17 16:01:28,946 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:01:35,948 [INFO] Created comtypes.gen directory: 'E:\Jarvis v3\venv\Lib\site-packages\comtypes\gen'
+2025-11-17 16:01:35,948 [INFO] Writing __init__.py file: 'E:\Jarvis v3\venv\Lib\site-packages\comtypes\gen\__init__.py'
+2025-11-17 16:01:35,974 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:01:35,976 [WARNING] TTS failed (ignored).
+2025-11-17 16:01:35,976 [INFO] SPEAK: Initialized Jarvis version 2 successfully.
+2025-11-17 16:01:35,982 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:01:35,990 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:01:35,992 [WARNING] TTS failed (ignored).
+2025-11-17 16:01:35,992 [INFO] SPEAK: You can now ask me questions or give commands.
+2025-11-17 16:01:35,997 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:01:36,004 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:01:36,006 [WARNING] TTS failed (ignored).
+2025-11-17 16:01:36,541 [INFO] 127.0.0.1 - - [2025-11-17 16:01:36] "GET /index.html HTTP/1.1" 200 1205 0.000723
+2025-11-17 16:01:36,557 [INFO] 127.0.0.1 - - [2025-11-17 16:01:36] "GET /style.css HTTP/1.1" 200 1973 0.003411
+2025-11-17 16:01:36,558 [INFO] 127.0.0.1 - - [2025-11-17 16:01:36] "GET /script.js HTTP/1.1" 200 2948 0.000646
+2025-11-17 16:01:36,559 [INFO] 127.0.0.1 - - [2025-11-17 16:01:36] "GET /eel.js HTTP/1.1" 200 6102 0.000291
+2025-11-17 16:01:44,786 [INFO] HANDLE QUERY: hi
+2025-11-17 16:01:44,786 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 16:01:44,795 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:01:44,801 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:01:44,803 [WARNING] TTS failed (ignored).
+2025-11-17 16:02:00,649 [INFO] HANDLE QUERY: hi
+2025-11-17 16:02:00,649 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 16:02:00,657 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:02:00,664 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:02:00,666 [WARNING] TTS failed (ignored).
+2025-11-17 16:03:15,512 [INFO] HANDLE QUERY: hi
+2025-11-17 16:03:15,512 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 16:03:15,521 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:03:15,527 [INFO] Could not import comtypes.gen, trying to create it.
+2025-11-17 16:03:15,529 [WARNING] TTS failed (ignored).
+2025-11-17 16:03:35,770 [ERROR] Gemini configuration failed: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+Traceback (most recent call last):
+  File "e:\Jarvis v3\Jarvis.py", line 118, in <module>
+    GEMINI_MODEL = genai.GenerativeModel(model_name="gemini-1.5-flash", api_version="v1")  # \u2705 New API works here
+TypeError: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+2025-11-17 16:03:36,986 [INFO] SPEAK: Initializing Jarvis version 2
+2025-11-17 16:03:37,211 [INFO] Imported existing <module 'comtypes.gen' from 'E:\\Jarvis v3\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-17 16:03:37,212 [INFO] Using writeable comtypes cache directory: 'E:\Jarvis v3\venv\Lib\site-packages\comtypes\gen'
+2025-11-17 16:03:37,225 [INFO] Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2025-11-17 16:03:37,231 [INFO] # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2025-11-17 16:03:37,297 [INFO] # Generating comtypes.gen.SpeechLib
+2025-11-17 16:03:37,303 [INFO] Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2025-11-17 16:03:37,304 [INFO] # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2025-11-17 16:03:37,309 [INFO] # Generating comtypes.gen.stdole
+2025-11-17 16:03:40,911 [INFO] SPEAK: Initialized Jarvis version 2 successfully.
+2025-11-17 16:03:44,192 [INFO] SPEAK: You can now ask me questions or give commands.
+2025-11-17 16:03:48,099 [INFO] 127.0.0.1 - - [2025-11-17 16:03:48] "GET /index.html HTTP/1.1" 200 1205 0.000841
+2025-11-17 16:03:48,111 [INFO] 127.0.0.1 - - [2025-11-17 16:03:48] "GET /style.css HTTP/1.1" 200 1973 0.000607
+2025-11-17 16:03:48,111 [INFO] 127.0.0.1 - - [2025-11-17 16:03:48] "GET /eel.js HTTP/1.1" 200 6102 0.000224
+2025-11-17 16:03:48,112 [INFO] 127.0.0.1 - - [2025-11-17 16:03:48] "GET /script.js HTTP/1.1" 200 2948 0.000495
+2025-11-17 16:03:50,796 [INFO] HANDLE QUERY: hi
+2025-11-17 16:03:50,796 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 16:04:34,828 [INFO] HANDLE QUERY: Message to AYUSH Verma "hi"
+2025-11-17 16:04:34,828 [INFO] SPEAK: Opening WhatsApp (Store version)...
+2025-11-17 16:04:51,083 [INFO] SPEAK: Message sent to AYUSH Verma
+2025-11-17 16:08:19,231 [ERROR] Gemini configuration failed: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+Traceback (most recent call last):
+  File "e:\Jarvis v3\Jarvis.py", line 118, in <module>
+    GEMINI_MODEL = genai.GenerativeModel(model_name="gemini-1.5-flash", api_version="v1")  # \u2705 New API works here
+TypeError: GenerativeModel.__init__() got an unexpected keyword argument 'api_version'
+2025-11-17 16:08:20,603 [INFO] SPEAK: Initializing Jarvis version 2
+2025-11-17 16:08:20,782 [INFO] Imported existing <module 'comtypes.gen' from 'E:\\Jarvis v3\\venv\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-17 16:08:20,782 [INFO] Using writeable comtypes cache directory: 'E:\Jarvis v3\venv\Lib\site-packages\comtypes\gen'
+2025-11-17 16:08:23,577 [INFO] SPEAK: Initialized Jarvis version 2 successfully.
+2025-11-17 16:08:26,862 [INFO] SPEAK: You can now ask me questions or give commands.
+2025-11-17 16:08:30,711 [INFO] 127.0.0.1 - - [2025-11-17 16:08:30] "GET /index.html HTTP/1.1" 200 1205 0.000933
+2025-11-17 16:08:30,724 [INFO] 127.0.0.1 - - [2025-11-17 16:08:30] "GET /style.css HTTP/1.1" 200 1973 0.000699
+2025-11-17 16:08:30,725 [INFO] 127.0.0.1 - - [2025-11-17 16:08:30] "GET /eel.js HTTP/1.1" 200 6102 0.000237
+2025-11-17 16:08:30,726 [INFO] 127.0.0.1 - - [2025-11-17 16:08:30] "GET /script.js HTTP/1.1" 200 2948 0.000429
+2025-11-17 16:08:32,366 [INFO] HANDLE QUERY: Hi
+2025-11-17 16:08:32,366 [INFO] SPEAK: Gemini API key not set.
+2025-11-17 16:08:35,101 [INFO] HANDLE QUERY: Hello
+2025-11-17 16:08:35,101 [INFO] SPEAK: Gemini API key not set.
